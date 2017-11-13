@@ -1,4 +1,4 @@
 Welcome to the 903 wiki!
 
-[[/images/Sketch.png|S]]
+[[/images/IMG_0020.JPG|S]]
 
